@@ -2,7 +2,7 @@
 ![Simon game being played](images/demo.gif)
 
 ## Description
-A memory game for the Pico!
+A memory game for the Raspberry Pi Pico 2!
 High score is 11, beat that!
 
 ## Parts
