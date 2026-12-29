@@ -19,7 +19,7 @@ High score is 11, beat that!
 3. Copy `main.py` to the Pico and plug it in.
 
 ## How it's wired
-![Breadboard layout](images/simon-breadboard.png)
+![Breadboard layout](images/simon_breadboard.png)
 
 ## Note
 This project was mainly to test myself by not using any tutorials besides the picozero docs for syntax.
