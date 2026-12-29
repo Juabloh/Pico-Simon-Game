@@ -1,7 +1,8 @@
-# Simon-RPi-Pico-Game
+# Pico Simon Game
+![Simon game being played](images/demo.gif)
 
 ## Description
-A memory game for the pico!
+A memory game for the Pico!
 High score is 11, beat that!
 
 ## Parts
@@ -17,5 +18,9 @@ High score is 11, beat that!
 2. Install the `picozero` library on the Pico.
 3. Copy `main.py` to the Pico and plug it in.
 
+## How it's wired
+![Breadboard layout](images/simon-breadboard.png)
+
 ## Note
 This project was mainly to test myself by not using any tutorials besides the picozero docs for syntax.
+
